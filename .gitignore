@@ -1,0 +1,30 @@
+﻿# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+secrets/
+credentials/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.temp
+
+# Exports and local data
+exports/
+data/
+*.csv
+*.jsonl
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# PowerShell history
+ConsoleHost_history.txt
